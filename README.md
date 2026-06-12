@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Makoto Yanagi :wave:
 
-<!--
-**makotoyanagi/makotoyanagi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML Developer** | Exploring GPU Computing & Deep Learning
 
-Here are some ideas to get you started:
+## :rocket: About Me
+- :seedling: Exploring **AMD ROCm**, **PyTorch**, and **HIP programming**
+- :computer: Interested in **AI model optimization** and **hardware-aware inference**
+- :round_pushpin: Based in Indonesia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## :hammer_and_wrench: Tech Stack
+- **Languages:** Python, C++, Bash
+- **ML/DL:** PyTorch, ONNX Runtime, scikit-learn
+- **GPU Computing:** ROCm, HIP, CUDA basics
+- **Tools:** Docker, Git, Linux, VS Code
+- **Frameworks:** FastAPI, Flask, PostgreSQL
+
+## :file_folder: Featured Projects
+- [rocm-playground](https://github.com/makotoyanagi/rocm-playground) -- Exploring AMD ROCm & HIP
+- [pytorch-experiments](https://github.com/makotoyanagi/pytorch-experiments) -- Deep learning experiments
+- [ml-utils](https://github.com/makotoyanagi/ml-utils) -- ML utility library
+- [onnx-inference-benchmark](https://github.com/makotoyanagi/onnx-inference-benchmark) -- Inference benchmarking
